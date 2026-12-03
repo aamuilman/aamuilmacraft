@@ -1,0 +1,53 @@
+MIT License
+
+Copyright (c) 2026 aamuilmacraft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Third-party components
+
+The files below are not original work of this project. Their own notices stay
+in the files, and their license texts are collected in licenses/:
+
+* EPD_3in97.cpp, EPD_3in97.h, DEV_Config.cpp, DEV_Config.h, GUI_Paint.cpp,
+  GUI_Paint.h and Debug.h come from the Waveshare e-Paper demo code and keep
+  their MIT terms in the file headers.
+* es8311.cpp, es8311.h and es8311_reg.h come from Espressif Systems and are
+  licensed under the Apache License 2.0 (licenses/APACHE-2.0.txt).
+* fonts.h comes from STMicroelectronics and keeps its BSD 3-Clause terms in
+  the file header.
+* stb_truetype.h is written by Sean Barrett and contributors and keeps its
+  public domain / MIT terms inside the file.
+* JetBrains Mono is Copyright 2020 The JetBrains Mono Project Authors and is
+  licensed under the SIL Open Font License 1.1
+  (licenses/OFL-JetBrainsMono.txt). Both embedded JetBrains Mono headers are
+  covered by that license.
+* Literata is Copyright 2015 The Literata Project Authors and is licensed
+  under the SIL Open Font License 1.1 (licenses/OFL-Literata.txt).
+
+The firmware links against the ESP32 Arduino core and against ArduinoJson,
+PNGdec, JPEGDEC and XPowersLib. Those are not bundled here; install them from
+their own sources and follow their licenses.
+
+Nothing in this repository grants rights to the Todoist, Groq, Open-Meteo,
+Espressif, Waveshare, M5Stack, JetBrains or Google names or logos. The project
+is not affiliated with any of them.
+
+The Pigeon sprites in sd-card/pigeon/ are original artwork by the author and
+are covered by the MIT license above. The top-bar icon PNGs are not included.
